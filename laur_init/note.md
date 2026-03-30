@@ -1,5 +1,10 @@
 # Laur Init
 
+1. 做好代码管理，从areal fork然后apply我的pr。**尽量不要在AReaL仓库下写自己的训练脚本，因为你不可能把脚本推到官方仓库里**
+2. 训练设置：dpsk 1.5B distill, dapo-math-17k数据集
+3. 首先跑通lora的各种初始化方法
+4. 先把baseline做solid，然后再研究新的方法
+
 This note records the plan and progress of the LoRA Init project.
 
 ---
